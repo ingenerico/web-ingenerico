@@ -21,7 +21,12 @@
 
 ## DEUDA TÉCNICA
 
-Vacía por ahora. Solo se anota o ejecuta bajo orden del desarrollador.
+Solo se anota o ejecuta bajo orden del desarrollador. Ambas son de configuración en Cloudflare, no de código.
+
+| Deuda | Problema                                                       | Impacto                                                          | Decisión temporal                                              | Tarea pendiente                                                                               |
+| ----- | -------------------------------------------------------------- | ---------------------------------------------------------------- | -------------------------------------------------------------- | --------------------------------------------------------------------------------------------- |
+| DMARC | La política del dominio está en `p=none`                       | Un correo falso con @ingenerico.com no se frena, solo se informa | Monitoreo con informes en DMARC Management desde el 2026-12-08 | Revisar informes; si no hay fuentes ajenas, subir a `p=quarantine` y luego evaluar `p=reject` |
+| BIMI  | El dominio no publica logo verificado para bandejas de entrada | El logo no aparece junto a los correos; sin efecto en seguridad  | Se omite: exige DMARC en `quarantine` o más estricto           | Tras cerrar la deuda DMARC, publicar registro BIMI con el logo en SVG compatible              |
 
 ## SIGUIENTE TAREA CONCRETA
 
