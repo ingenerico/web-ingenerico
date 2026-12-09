@@ -44,3 +44,11 @@ test("las flechas del teclado cambian de tab", async ({ page }) => {
 		page.getByRole("tabpanel").getByRole("heading", { level: 3 }),
 	).toHaveText("Animación de personajes");
 });
+
+test("la ficha muestra el título antes de las opciones", async ({ page }) => {
+	await page.goto("/");
+	const firstChild = page.locator(".spec > :first-child");
+	await expect(firstChild).toHaveText("Elige por dónde empezar");
+	await page.getByRole("tab").nth(1).click();
+	await expect(firstChild).toHaveText("Elige por dónde empezar");
+});

@@ -71,6 +71,8 @@ function buildSpec(service: Service, selectedPlan: number): HTMLElement {
 	const title = document.createElement("p");
 	title.className = "title";
 	title.textContent = "Elige por dónde empezar";
+	// El título va primero, igual que en la plantilla estática.
+	spec.appendChild(title);
 
 	const link = document.createElement("a");
 	link.className = "btn btn-yellow full";
@@ -108,7 +110,7 @@ function buildSpec(service: Service, selectedPlan: number): HTMLElement {
 	});
 
 	updateLink(selectedPlan);
-	spec.append(title, link);
+	spec.appendChild(link);
 	return spec;
 }
 
