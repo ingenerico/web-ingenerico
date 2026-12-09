@@ -10,7 +10,7 @@ Lista ordenada nativa: el orden de los pasos es contenido, no decoración.
 
 ## CÓMO FUNCIONA
 
-Maquetado estático en `index.html` sin comportamiento.
+Maquetado estático en plantilla, incrustado en el build, sin comportamiento.
 
 ## REGLAS DE NEGOCIO
 
@@ -25,10 +25,9 @@ Sin datos ni enlaces. Vale lo definido en [§5.1](../AGENTS.md#51-prohibido-sin-
 
 ## ARCHIVOS / SECCIONES / EVENTOS INVOLUCRADOS
 
-| Ruta                      | Rol                            |
-| ------------------------- | ------------------------------ |
-| `index.html`              | Lista de pasos estática        |
-| `src/components/Process/` | Estilos y módulo de la sección |
+| Ruta                      | Rol                         |
+| ------------------------- | --------------------------- |
+| `src/components/Process/` | Maquetado, estilos y módulo |
 
 ## TESTS
 

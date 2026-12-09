@@ -2,7 +2,7 @@
 
 ## QUÉ HACE
 
-Tokens visuales y base global. Sin estilos de sección todavía.
+Tokens visuales, base global y punto de entrada de los estilos de cada componente.
 
 ## POR QUÉ SE IMPLEMENTÓ ASÍ
 
@@ -10,7 +10,7 @@ Un solo lugar para color, tipografía y base. Las secciones solo anidan bajo su 
 
 ## CÓMO FUNCIONA
 
-`tokens.css` importa las fuentes empaquetadas y expone variables. `styles.css` fija la base mobile first.
+`tokens.css` importa las fuentes empaquetadas y expone variables. `styles.css` importa los tokens y el CSS de cada componente, y fija la base mobile first.
 
 ## REGLAS DE NEGOCIO
 
@@ -29,11 +29,11 @@ Sin datos ni enlaces aquí. Vale lo definido en [§5.1](../AGENTS.md#51-prohibid
 | Ruta                    | Rol                                |
 | ----------------------- | ---------------------------------- |
 | `src/styles/tokens.css` | Paleta, tipografías y ancho máximo |
-| `src/styles/styles.css` | Base global y foco visible         |
+| `src/styles/styles.css` | Base global, foco e importaciones  |
 
 ## TESTS
 
-Sin tests unitarios para CSS. Se verifica con `pnpm exec biome check .` y revisión visual en Fase 3.
+Sin tests unitarios para CSS. Se verifica con `pnpm exec biome check .`, revisión visual y Axe en `e2e/accessibility.spec.ts`.
 
 ## ENLACES INTERNOS RELACIONADOS
 

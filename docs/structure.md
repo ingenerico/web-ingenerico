@@ -14,7 +14,7 @@ Vite genera `dist/` sin servidor de aplicación. Biome es la única herramienta 
 
 ## REGLAS DE NEGOCIO
 
-Hero con contenido real en su plantilla. Las secciones restantes se migraron al mismo modelo.
+Todas las secciones viven en su plantilla de componente y se incrustan en `index.html` durante el build.
 
 ## SEGURIDAD ESPECÍFICA
 
@@ -22,15 +22,15 @@ Sin datos ni enlaces externos en esta base. Vale lo definido en [§5.1](../AGENT
 
 ## ARCHIVOS / SECCIONES / EVENTOS INVOLUCRADOS
 
-| Ruta              | Rol                                  |
-| ----------------- | ------------------------------------ |
-| `index.html`      | Entrada y contenido estático         |
-| `src/main.ts`     | Cableado inicial                     |
-| `src/styles/`     | Tokens y estilos globales            |
-| `src/components/` | Estilos y comportamiento por sección |
-| `src/core/`       | Helpers compartidos                  |
-| `src/data/`       | Datos tipados del sitio              |
-| `public/`         | Archivos estáticos                   |
+| Ruta              | Rol                                 |
+| ----------------- | ----------------------------------- |
+| `index.html`      | Entrada, metadatos y composición    |
+| `src/main.ts`     | Cableado inicial                    |
+| `src/styles/`     | Tokens y estilos globales           |
+| `src/components/` | Maquetado, estilos y comportamiento |
+| `src/core/`       | Helpers compartidos                 |
+| `src/data/`       | Datos tipados del sitio             |
+| `public/`         | Archivos estáticos                  |
 
 ## TESTS
 

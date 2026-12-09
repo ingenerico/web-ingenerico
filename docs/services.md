@@ -6,7 +6,7 @@
 
 ## POR QUÉ SE IMPLEMENTÓ ASÍ
 
-El contenido estático queda en `index.html` para leerse sin JS. Los tabs cambian en Fase 2 desde los datos.
+El contenido estático queda en la plantilla para leerse sin JS. Los tabs reconstruyen el panel desde los datos.
 
 ## CÓMO FUNCIONA
 
@@ -26,11 +26,10 @@ Enlace centralizado y validado en tests. Vale lo definido en [§5.1](../AGENTS.m
 
 ## ARCHIVOS / SECCIONES / EVENTOS INVOLUCRADOS
 
-| Ruta                       | Rol                              |
-| -------------------------- | -------------------------------- |
-| `index.html`               | Índice, ficha y enlace estáticos |
-| `src/components/Services/` | Estilos y módulo de la sección   |
-| `src/data/site.ts`         | Fuente de servicios y planes     |
+| Ruta                       | Rol                                 |
+| -------------------------- | ----------------------------------- |
+| `src/components/Services/` | Maquetado, estilos y comportamiento |
+| `src/data/site.ts`         | Fuente de servicios y planes        |
 
 ## TESTS
 
