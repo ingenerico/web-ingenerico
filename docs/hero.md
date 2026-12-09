@@ -6,7 +6,7 @@ Portada con titular, subtítulo de qué se ofrece y para quién, y un único bot
 
 ## POR QUÉ SE IMPLEMENTÓ ASÍ
 
-El sitio recibe tráfico de anuncios: quien llega debe entender la oferta en la primera pantalla. Se retiró el ojo animado porque generaba desconfianza; el símbolo solo vive en el logo.
+El sitio recibe tráfico de anuncios: quien llega debe entender la oferta en la primera pantalla. El titular es corto y bastante más grande que el subtítulo para que no se confundan. Se retiró el ojo animado porque generaba desconfianza; el símbolo solo vive en el logo.
 
 ## CÓMO FUNCIONA
 
@@ -20,6 +20,7 @@ Texto estático en plantilla, a todo el ancho. `Hero.ts` solo arma la cinta desd
 | Contacto    | Botón principal a `wa.me` con `HERO_WHATSAPP_MESSAGE` |
 | Ilustración | Ninguna; el ojo no se usa fuera del logo              |
 | Movimiento  | La cinta se anima solo si el sistema lo permite       |
+| Botón       | Ancho según su texto, también en móvil                |
 
 ## SEGURIDAD ESPECÍFICA
 

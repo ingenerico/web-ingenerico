@@ -12,9 +12,9 @@
 }
 
 .hero-copy h1 {
-	font-size: clamp(36px, 6.4vw, 88px);
+	font-size: clamp(46px, 9vw, 120px);
 	font-weight: 800;
-	line-height: 1.02;
+	line-height: 0.98;
 	letter-spacing: -0.04em;
 	margin: 0;
 	text-wrap: balance;
@@ -22,9 +22,9 @@
 }
 
 .hero-copy .hero-lede {
-	margin: 22px 0 0;
-	max-width: 640px;
-	font-size: clamp(17px, 1.5vw, 20px);
+	margin: 28px 0 0;
+	max-width: 600px;
+	font-size: clamp(17px, 1.4vw, 19px);
 	line-height: 1.5;
 	color: var(--muted-on-dark);
 }
@@ -33,12 +33,7 @@
 	display: flex;
 	flex-wrap: wrap;
 	gap: 10px;
-	margin-top: 26px;
-
-	& .btn {
-		flex: 1;
-		justify-content: center;
-	}
+	margin-top: 30px;
 }
 
 .ticker {
@@ -84,14 +79,6 @@
 @media (width > 900px) {
 	.hero {
 		padding: clamp(48px, 7vw, 96px) 0 clamp(56px, 7vw, 96px);
-	}
-
-	.hero-copy .acts {
-		gap: 12px;
-
-		& .btn {
-			flex: none;
-		}
 	}
 
 	.ticker {
