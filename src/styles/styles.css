@@ -74,7 +74,7 @@ svg {
 .wrap {
 	max-width: var(--max-width);
 	margin: 0 auto;
-	padding: 0 18px;
+	padding-inline: 18px;
 }
 
 .mono {
@@ -209,7 +209,7 @@ svg {
 
 @media (width > 768px) {
 	.wrap {
-		padding: 0 48px;
+		padding-inline: 48px;
 	}
 }
 

@@ -2,6 +2,7 @@ import { expect, test } from "@playwright/test";
 
 test("las secciones aparecen al entrar en vista", async ({ page }) => {
 	await page.goto("/");
+	await page.locator("#servicios").scrollIntoViewIfNeeded();
 	await expect(page.locator("#servicios")).toHaveClass(/is-revealed/);
 	await page.locator("footer").scrollIntoViewIfNeeded();
 	await expect(page.locator("footer")).toHaveClass(/is-revealed/);

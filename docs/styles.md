@@ -14,11 +14,12 @@ Un solo lugar para color, tipografía y base. Las secciones solo anidan bajo su 
 
 ## REGLAS DE NEGOCIO
 
-| Regla         | Detalle                                                           |
-| ------------- | ----------------------------------------------------------------- |
-| Unidades      | `px` para tamaños; `%`, `fr` y viewport solo donde tengan sentido |
-| Media queries | Sintaxis moderna `@media (width > 768px)`                         |
-| Movimiento    | `prefers-reduced-motion` desactiva el desplazamiento suave        |
+| Regla         | Detalle                                                            |
+| ------------- | ------------------------------------------------------------------ |
+| Unidades      | `px` para tamaños; `%`, `fr` y viewport solo donde tengan sentido  |
+| Media queries | Sintaxis moderna `@media (width > 768px)`                          |
+| Movimiento    | `prefers-reduced-motion` desactiva el desplazamiento suave         |
+| Contenedor    | `.wrap` solo fija `padding-inline`; el vertical es de cada sección |
 
 ## SEGURIDAD ESPECÍFICA
 
