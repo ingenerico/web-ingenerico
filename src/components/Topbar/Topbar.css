@@ -34,11 +34,6 @@
 	flex: none;
 }
 
-.topbar .btn {
-	padding: 11px 14px;
-	font-size: 11px;
-}
-
 .menu-button {
 	display: inline-flex;
 	flex-direction: column;

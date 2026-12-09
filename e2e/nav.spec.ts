@@ -39,3 +39,11 @@ test("navegación visible en escritorio", async ({ page }) => {
 		page.getByRole("navigation", { name: "Principal" }),
 	).toBeVisible();
 });
+
+test("barra superior y pie sin botón de agendar ni teléfono", async ({
+	page,
+}) => {
+	await page.goto("/");
+	await expect(page.locator(".topbar .btn")).toHaveCount(0);
+	await expect(page.locator('footer a[href^="tel:"]')).toHaveCount(0);
+});

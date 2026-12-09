@@ -2,7 +2,7 @@
 
 ## QUÉ HACE
 
-Portada con titular, subtítulo de qué se ofrece y para quién, botón directo a WhatsApp y llamado a ver servicios. La cinta inferior se arma desde datos y duplica sus elementos para el bucle.
+Portada con titular, subtítulo de qué se ofrece y para quién, y un único botón directo a WhatsApp. La cinta inferior se arma desde datos y duplica sus elementos para el bucle.
 
 ## POR QUÉ SE IMPLEMENTÓ ASÍ
 
@@ -16,7 +16,7 @@ Texto estático en plantilla, a todo el ancho. `Hero.ts` solo arma la cinta desd
 
 | Regla       | Detalle                                               |
 | ----------- | ----------------------------------------------------- |
-| Contenido   | Titular, subtítulo y llamados, legibles sin JS        |
+| Contenido   | Titular, subtítulo y un solo llamado, legibles sin JS |
 | Contacto    | Botón principal a `wa.me` con `HERO_WHATSAPP_MESSAGE` |
 | Ilustración | Ninguna; el ojo no se usa fuera del logo              |
 | Movimiento  | La cinta se anima solo si el sistema lo permite       |

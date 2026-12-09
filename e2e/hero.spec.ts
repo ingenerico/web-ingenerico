@@ -14,12 +14,14 @@ test("el botón de WhatsApp usa el número y mensaje centralizados", async ({
 	);
 });
 
-test("portada con titular, subtítulo y llamado, sin ojo", async ({ page }) => {
+test("portada con titular, subtítulo y un solo llamado, sin ojo", async ({
+	page,
+}) => {
 	await page.goto("/");
 	const hero = page.locator("#inicio");
 	await expect(hero.locator("h1")).toBeVisible();
 	await expect(hero.locator(".hero-lede")).toBeVisible();
-	await expect(hero.locator('a[href="#servicios"]')).toBeVisible();
+	await expect(hero.getByRole("link")).toHaveCount(1);
 	await expect(hero.locator("svg")).toHaveCount(0);
 });
 

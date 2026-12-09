@@ -131,18 +131,6 @@ svg {
 	justify-content: center;
 }
 
-.btn-outline {
-	background: transparent;
-	color: var(--bone);
-	border-color: var(--bone);
-}
-
-.btn-outline:hover {
-	background: var(--yellow);
-	border-color: var(--yellow);
-	color: var(--ink);
-}
-
 .is-revealed {
 	animation: rise 0.9s cubic-bezier(0.2, 0.7, 0.2, 1);
 }

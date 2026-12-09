@@ -2,7 +2,7 @@
 
 ## QUÉ HACE
 
-Barra superior fija con marca, navegación, llamado y menú móvil.
+Barra superior fija con marca, navegación y menú móvil, sin botón de llamado.
 
 ## POR QUÉ SE IMPLEMENTÓ ASÍ
 

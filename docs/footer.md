@@ -2,7 +2,7 @@
 
 ## QUÉ HACE
 
-Pie con identidad, cobertura y rutas de contacto.
+Pie con identidad y enlace a redes. El contacto vive en los botones de WhatsApp, no en el pie.
 
 ## POR QUÉ SE IMPLEMENTÓ ASÍ
 
@@ -14,10 +14,10 @@ Maquetado estático en plantilla, incrustado en el build.
 
 ## REGLAS DE NEGOCIO
 
-| Regla            | Detalle                       |
-| ---------------- | ----------------------------- |
-| Contacto directo | Teléfono con enlace `tel:`    |
-| Externo          | YouTube abre en pestaña nueva |
+| Regla    | Detalle                                    |
+| -------- | ------------------------------------------ |
+| Teléfono | No se publica; el contacto va por WhatsApp |
+| Externo  | YouTube abre en pestaña nueva              |
 
 ## SEGURIDAD ESPECÍFICA
 
