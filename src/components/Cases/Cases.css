@@ -72,6 +72,11 @@
 	color: var(--yellow);
 }
 
+.thumb.yellow {
+	background: var(--yellow);
+	color: var(--ink);
+}
+
 .thumb.red {
 	background: var(--red-ink);
 	color: var(--bone);
@@ -131,11 +136,10 @@
 
 @media (width > 900px) {
 	.cases {
-		grid-template-columns: repeat(12, 1fr);
+		grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
 	}
 
 	.case {
-		grid-column: span 6;
 		min-height: 360px;
 	}
 }

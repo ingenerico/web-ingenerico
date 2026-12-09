@@ -1,7 +1,11 @@
 import { expect, test } from "@playwright/test";
 
 // Dominios de clientes reales aprobados para enlazar desde Casos.
-const ALLOWED_CASE_HOSTS: string[] = ["klingo.co", "mundouniformes.com.co"];
+const ALLOWED_CASE_HOSTS: string[] = [
+	"klingo.co",
+	"mundouniformes.com.co",
+	"genmail.pages.dev",
+];
 
 test("casos reales con enlace seguro al sitio publicado", async ({ page }) => {
 	await page.goto("/");
