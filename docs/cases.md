@@ -2,37 +2,41 @@
 
 ## QUÉ HACE
 
-Cuatro trabajos recientes con problema, solución y resultado medible.
+Proyectos reales publicados, con cliente, proyecto y enlace al sitio en vivo.
 
 ## POR QUÉ SE IMPLEMENTÓ ASÍ
 
-Tarjetas estáticas en plantilla. La imagen es decorativa en CSS para no depender de archivos pendientes.
+El sitio se usa como destino de anuncios: solo se muestran trabajos verificables, sin cifras que no se puedan demostrar. La miniatura es un panel decorativo en CSS con el dominio, sin imágenes externas.
 
 ## CÓMO FUNCIONA
 
-Maquetado estático sin comportamiento.
+Maquetado estático en plantilla, incrustado en el build, sin comportamiento. Cada tarjeta enlaza al sitio del cliente en pestaña nueva.
 
 ## REGLAS DE NEGOCIO
 
-| Regla     | Detalle                            |
-| --------- | ---------------------------------- |
-| Casos     | Cuatro, con las tres filas siempre |
-| Resultado | Siempre con cifra destacada        |
+| Regla     | Detalle                                                           |
+| --------- | ----------------------------------------------------------------- |
+| Casos     | Solo proyectos reales y publicados                                |
+| Contenido | Cliente y proyecto; cifras solo si son verificables               |
+| Enlace    | Sitio en vivo con `https`, `target="_blank"` y `rel="noopener"`   |
+| Dominios  | Lista aprobada en `e2e/cases.spec.ts`; un caso nuevo la actualiza |
 
 ## SEGURIDAD ESPECÍFICA
 
-Sin datos ni enlaces. Vale lo definido en [§5.1](../AGENTS.md#51-prohibido-sin-excepción).
+Los enlaces de clientes viven solo en la plantilla, igual que los del pie, y el flujo valida protocolo, dominio y `rel="noopener"`. Vale lo definido en [§5.1](../AGENTS.md#51-prohibido-sin-excepción).
 
 ## ARCHIVOS / SECCIONES / EVENTOS INVOLUCRADOS
 
-| Ruta                    | Rol                         |
-| ----------------------- | --------------------------- |
-| `src/components/Cases/` | Maquetado, estilos y módulo |
+| Ruta                    | Rol                                 |
+| ----------------------- | ----------------------------------- |
+| `src/components/Cases/` | Maquetado, estilos y módulo         |
+| `e2e/cases.spec.ts`     | Conteo, dominios aprobados y enlace |
 
 ## TESTS
 
-Estático se verifica en Playwright.
+Flujo en Playwright y contraste con Axe en `e2e/accessibility.spec.ts`.
 
 ## ENLACES INTERNOS RELACIONADOS
 
 - [§7.2](../AGENTS.md#72-patrón-de-componentes-frontend)
+- [§8](../AGENTS.md#8-seguridad-solo-frontend)

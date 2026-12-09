@@ -17,8 +17,7 @@ La base es `0` sin declarar. Cada capa encima usa el siguiente entero.
 | Nivel | Uso                             |
 | ----- | ------------------------------- |
 | `1`   | Barra superior fija             |
-| `2`   | Brillo del ojo en tarjetas      |
-| `3`   | Enlace para saltar al contenido |
+| `2`   | Enlace para saltar al contenido |
 
 ## SEGURIDAD ESPECÍFICA
 
@@ -29,12 +28,11 @@ Sin datos ni enlaces. Vale lo definido en [§5.1](../AGENTS.md#51-prohibido-sin-
 | Ruta                               | Rol               |
 | ---------------------------------- | ----------------- |
 | `src/components/Topbar/Topbar.css` | Nivel de la barra |
-| `src/components/Cases/Cases.css`   | Nivel del brillo  |
 | `src/styles/styles.css`            | Nivel del salto   |
 
 ## TESTS
 
-Revisión manual en cada sección nueva. El próximo nivel libre es `4`.
+Revisión manual en cada sección nueva. El próximo nivel libre es `3`.
 
 ## ENLACES INTERNOS RELACIONADOS
 

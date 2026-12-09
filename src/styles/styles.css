@@ -57,7 +57,7 @@ svg {
 	position: absolute;
 	left: 16px;
 	top: -48px;
-	z-index: 3;
+	z-index: 2;
 	background: var(--yellow);
 	color: var(--ink);
 	font: 600 12px var(--font-family-mono);

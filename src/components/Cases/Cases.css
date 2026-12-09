@@ -58,89 +58,23 @@
 	border: 1px solid var(--line-soft);
 }
 
-.case .thumb .blob {
-	width: 42%;
-	aspect-ratio: 1;
-	border-radius: 50%;
-	position: relative;
-}
-
-.case .thumb .blob::after {
-	content: "";
-	position: absolute;
-	inset: 26% 16% 26% 16%;
-	border-radius: 50%;
-}
-
-.case .thumb .blob::before {
-	content: "";
-	position: absolute;
-	left: 44%;
-	top: 36%;
-	width: 16%;
-	height: 24%;
-	border-radius: 50%;
-	z-index: 2;
-}
-
-.thumb.red-dark {
-	background: var(--ink);
-}
-
-.thumb.red-dark .blob {
-	background: var(--red);
-}
-
-.thumb.red-dark .blob::after {
-	background: var(--ink);
-}
-
-.thumb.red-dark .blob::before {
-	background: var(--bone);
-}
-
-.thumb.yellow {
-	background: var(--yellow);
-}
-
-.thumb.yellow .blob {
-	background: var(--ink);
-}
-
-.thumb.yellow .blob::after {
-	background: var(--yellow);
-}
-
-.thumb.yellow .blob::before {
-	background: var(--ink);
-}
-
-.thumb.red-yellow {
-	background: var(--red);
-}
-
-.thumb.red-yellow .blob {
-	background: var(--yellow);
-}
-
-.thumb.red-yellow .blob::after {
-	background: var(--red);
-}
-
-.thumb.red-yellow .blob::before {
-	background: var(--bone);
+.case .thumb span {
+	font-family: var(--font-family-mono);
+	font-size: clamp(14px, 2.4vw, 22px);
+	letter-spacing: 0.04em;
+	padding: 0 16px;
+	text-align: center;
+	overflow-wrap: anywhere;
 }
 
 .thumb.dark {
 	background: var(--ink);
+	color: var(--yellow);
 }
 
-.thumb.dark .blob {
-	background: var(--yellow);
-}
-
-.thumb.dark .blob::after {
-	background: var(--ink);
+.thumb.red {
+	background: var(--red-ink);
+	color: var(--bone);
 }
 
 .case h3 {
@@ -182,10 +116,17 @@
 	font-weight: 500;
 }
 
-.case .meta dd b {
-	background: var(--yellow);
-	padding: 0 0.18em;
-	font-weight: 700;
+.case .case-link {
+	font-family: var(--font-family-mono);
+	font-size: 12px;
+	letter-spacing: 0.08em;
+	text-decoration: underline;
+	text-underline-offset: 4px;
+	align-self: flex-start;
+
+	&:hover {
+		color: var(--red-ink);
+	}
 }
 
 @media (width > 900px) {
@@ -194,11 +135,7 @@
 	}
 
 	.case {
-		grid-column: span 5;
+		grid-column: span 6;
 		min-height: 360px;
-	}
-
-	.case.wide {
-		grid-column: span 7;
 	}
 }
