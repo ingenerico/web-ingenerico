@@ -15,6 +15,10 @@ export interface Service {
 
 export const WHATSAPP_NUMBER = "573173062346";
 
+// Mensaje del botón de WhatsApp del hero; la plantilla lo lleva ya codificado.
+export const HERO_WHATSAPP_MESSAGE =
+	"Hola Ingenerico, quiero cotizar un proyecto.";
+
 export const TICKER_ITEMS: string[] = [
 	"Diseño hecho para tu marca",
 	"Una web en menos de una semana",

@@ -2,7 +2,7 @@
 
 ## QUÉ HACE
 
-Portada con titular, subtítulo de qué se ofrece y para quién, y llamado a ver servicios. La cinta inferior se arma desde datos y duplica sus elementos para el bucle.
+Portada con titular, subtítulo de qué se ofrece y para quién, botón directo a WhatsApp y llamado a ver servicios. La cinta inferior se arma desde datos y duplica sus elementos para el bucle.
 
 ## POR QUÉ SE IMPLEMENTÓ ASÍ
 
@@ -14,23 +14,24 @@ Texto estático en plantilla, a todo el ancho. `Hero.ts` solo arma la cinta desd
 
 ## REGLAS DE NEGOCIO
 
-| Regla       | Detalle                                         |
-| ----------- | ----------------------------------------------- |
-| Contenido   | Titular, subtítulo y llamado, legibles sin JS   |
-| Ilustración | Ninguna; el ojo no se usa fuera del logo        |
-| Movimiento  | La cinta se anima solo si el sistema lo permite |
+| Regla       | Detalle                                               |
+| ----------- | ----------------------------------------------------- |
+| Contenido   | Titular, subtítulo y llamados, legibles sin JS        |
+| Contacto    | Botón principal a `wa.me` con `HERO_WHATSAPP_MESSAGE` |
+| Ilustración | Ninguna; el ojo no se usa fuera del logo              |
+| Movimiento  | La cinta se anima solo si el sistema lo permite       |
 
 ## SEGURIDAD ESPECÍFICA
 
-Sin datos ni enlaces externos. Vale lo definido en [§5.1](../AGENTS.md#51-prohibido-sin-excepción).
+El enlace `wa.me` va codificado en la plantilla para funcionar sin JS; el flujo lo compara con `buildWhatsAppUrl` y el número central. Vale lo definido en [§5.1](../AGENTS.md#51-prohibido-sin-excepción).
 
 ## ARCHIVOS / SECCIONES / EVENTOS INVOLUCRADOS
 
-| Ruta                   | Rol                                   |
-| ---------------------- | ------------------------------------- |
-| `src/components/Hero/` | Maquetado, estilos y cinta            |
-| `src/data/site.ts`     | Elementos de la cinta                 |
-| `e2e/hero.spec.ts`     | Contenido sin ojo, cinta y movimiento |
+| Ruta                   | Rol                                     |
+| ---------------------- | --------------------------------------- |
+| `src/components/Hero/` | Maquetado, estilos y cinta              |
+| `src/data/site.ts`     | Cinta y mensaje de WhatsApp             |
+| `e2e/hero.spec.ts`     | WhatsApp, contenido, cinta y movimiento |
 
 ## TESTS
 

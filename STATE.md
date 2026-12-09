@@ -30,7 +30,7 @@ Solo se anota o ejecuta bajo orden del desarrollador. Ambas son de configuració
 
 ## SIGUIENTE TAREA CONCRETA
 
-Agregar en el hero un segundo botón directo a WhatsApp, junto a "Ver servicios", para el tráfico de anuncios. El enlace se arma con el helper y el número centralizado, igual que el CTA de cierre.
+Sin tareas pendientes.
 
 ## TAREAS PENDIENTES
 

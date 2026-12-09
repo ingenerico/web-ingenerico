@@ -6,7 +6,7 @@ Sitio estático del estudio: servicios, proceso, casos, preguntas y contacto por
 
 | Sección   | Contenido                                               |
 | --------- | ------------------------------------------------------- |
-| Hero      | Titular, subtítulo y llamado a ver servicios            |
+| Hero      | Titular, subtítulo, WhatsApp y llamado a ver servicios  |
 | Servicios | Índice por servicio con ficha, planes y enlace WhatsApp |
 | Proceso   | Pasos de trabajo en cuatro etapas                       |
 | Casos     | Proyectos reales publicados con enlace al sitio         |

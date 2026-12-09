@@ -1,4 +1,18 @@
 import { expect, test } from "@playwright/test";
+import { buildWhatsAppUrl } from "../src/core/whatsapp.ts";
+import { HERO_WHATSAPP_MESSAGE, WHATSAPP_NUMBER } from "../src/data/site.ts";
+
+test("el botón de WhatsApp usa el número y mensaje centralizados", async ({
+	page,
+}) => {
+	await page.goto("/");
+	const link = page.locator("#inicio").getByRole("link", { name: /WhatsApp/ });
+	await expect(link).toBeVisible();
+	await expect(link).toHaveAttribute(
+		"href",
+		buildWhatsAppUrl(WHATSAPP_NUMBER, HERO_WHATSAPP_MESSAGE),
+	);
+});
 
 test("portada con titular, subtítulo y llamado, sin ojo", async ({ page }) => {
 	await page.goto("/");
