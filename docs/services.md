@@ -2,15 +2,22 @@
 
 ## QUÉ HACE
 
-Índice de servicios con ficha del primer servicio y enlace de diagnóstico.
+Índice de servicios con ficha del primer servicio y enlace de diagnóstico. En escritorio son pestañas; en móvil, acordeón.
 
 ## POR QUÉ SE IMPLEMENTÓ ASÍ
 
-El contenido estático queda en la plantilla para leerse sin JS. Los tabs reconstruyen el panel desde los datos.
+El contenido estático queda en la plantilla para leerse sin JS. Los tabs reconstruyen el panel desde los datos. En móvil, ver los cuatro títulos seguidos y luego una sola descripción confundía: por eso el panel se abre debajo de su servicio.
 
 ## CÓMO FUNCIONA
 
 El índice marca el primer servicio. Al elegir un tab, el panel se reconstruye desde los datos con `createElement` y el enlace se recodifica con el plan elegido. Los listeners se liberan con `AbortController` en `destroy()`.
+
+Con `matchMedia("(width <= 900px)")` el componente cambia de patrón:
+
+| Ancho     | Patrón   | Roles y estado                                | Orden del panel                                                               |
+| --------- | -------- | --------------------------------------------- | ----------------------------------------------------------------------------- |
+| > 900 px  | Pestañas | `tablist`, `tab`, `tabpanel`, `aria-selected` | Al lado del índice                                                            |
+| <= 900 px | Acordeón | Botones con `aria-expanded`, panel `region`   | Debajo del servicio abierto: ficha y luego descripción, sin repetir el nombre |
 
 ## REGLAS DE NEGOCIO
 

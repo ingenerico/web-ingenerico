@@ -129,22 +129,66 @@ export function renderServices(): ServicesComponent {
 	const { signal } = controller;
 	let current = 0;
 
+	// En móvil las pestañas pasan a acordeón: el panel va justo debajo
+	// del servicio activo, así título, ficha y descripción quedan juntos.
+	const mobileQuery = window.matchMedia("(width <= 900px)");
+
+	const applyLayout = (): void => {
+		const mobile = mobileQuery.matches;
+		const service = SERVICES[current];
+		if (mobile) {
+			index.removeAttribute("role");
+			index.removeAttribute("aria-label");
+			panel.setAttribute("role", "region");
+			panel.setAttribute("aria-label", service?.name ?? "Servicio");
+		} else {
+			index.setAttribute("role", "tablist");
+			index.setAttribute("aria-label", "Servicios");
+			panel.setAttribute("role", "tabpanel");
+			panel.removeAttribute("aria-label");
+		}
+		tabs.forEach((tab, tabIndex) => {
+			const active = tabIndex === current;
+			if (mobile) {
+				tab.removeAttribute("role");
+				tab.removeAttribute("aria-selected");
+				tab.setAttribute("aria-expanded", String(active));
+				tab.setAttribute("aria-controls", panel.id);
+				tab.tabIndex = 0;
+			} else {
+				tab.setAttribute("role", "tab");
+				tab.setAttribute("aria-selected", String(active));
+				tab.removeAttribute("aria-expanded");
+				tab.removeAttribute("aria-controls");
+				tab.tabIndex = active ? 0 : -1;
+			}
+		});
+		const activeTab = tabs[current];
+		if (mobile && activeTab !== undefined) {
+			activeTab.after(panel);
+		} else {
+			index.after(panel);
+		}
+	};
+
 	const select = (serviceIndex: number, focusTab: boolean): void => {
 		const service = SERVICES[serviceIndex];
 		if (service === undefined) {
 			return;
 		}
 		current = serviceIndex;
-		tabs.forEach((tab, tabIndex) => {
-			const active = tabIndex === serviceIndex;
-			tab.setAttribute("aria-selected", String(active));
-			tab.tabIndex = active ? 0 : -1;
-			if (active && focusTab) {
-				tab.focus();
-			}
-		});
 		panel.replaceChildren(buildInfo(service), buildSpec(service, 0));
+		applyLayout();
+		const activeTab = tabs[serviceIndex];
+		if (activeTab === undefined) {
+			return;
+		}
+		if (focusTab) {
+			activeTab.focus();
+		}
 	};
+
+	mobileQuery.addEventListener("change", applyLayout, { signal });
 
 	index.addEventListener(
 		"click",
@@ -154,6 +198,15 @@ export function renderServices(): ServicesComponent {
 				return;
 			}
 			select(tabs.indexOf(tab as HTMLElement), false);
+			if (mobileQuery.matches) {
+				const reduce = window.matchMedia(
+					"(prefers-reduced-motion: reduce)",
+				).matches;
+				tab.scrollIntoView({
+					block: "start",
+					behavior: reduce ? "auto" : "smooth",
+				});
+			}
 		},
 		{ signal },
 	);
@@ -162,10 +215,11 @@ export function renderServices(): ServicesComponent {
 		"keydown",
 		(event) => {
 			if (
-				event.key !== "ArrowRight" &&
-				event.key !== "ArrowLeft" &&
-				event.key !== "Home" &&
-				event.key !== "End"
+				mobileQuery.matches ||
+				(event.key !== "ArrowRight" &&
+					event.key !== "ArrowLeft" &&
+					event.key !== "Home" &&
+					event.key !== "End")
 			) {
 				return;
 			}

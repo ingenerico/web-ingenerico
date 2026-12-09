@@ -24,14 +24,34 @@ test("el enlace WhatsApp lleva el mensaje codificado", async ({ page }) => {
 	);
 });
 
-test("pestañas apiladas en móvil sin scroll lateral", async ({ page }) => {
+test("servicios apilados en móvil sin scroll lateral", async ({ page }) => {
 	await page.setViewportSize({ width: 375, height: 667 });
 	await page.goto("/");
 	const overflow = await page
 		.locator(".index")
 		.evaluate((element) => element.scrollWidth - element.clientWidth);
 	expect(overflow).toBeLessThanOrEqual(0);
-	await expect(page.getByRole("tab").nth(3)).toBeVisible();
+	await expect(page.locator(".index .tab").nth(3)).toBeVisible();
+});
+
+test("en móvil la descripción va debajo de su servicio", async ({ page }) => {
+	await page.setViewportSize({ width: 375, height: 667 });
+	await page.goto("/");
+	const items = page.locator(".index > *");
+	await expect(items.nth(1)).toHaveClass(/panel/);
+	await expect(page.locator(".index .tab").nth(0)).toHaveAttribute(
+		"aria-expanded",
+		"true",
+	);
+	await page.locator(".index .tab").nth(2).click();
+	await expect(items.nth(3)).toHaveClass(/panel/);
+	await expect(
+		page.getByRole("region", { name: "Software a la medida" }),
+	).toBeVisible();
+	await expect(page.locator(".index .tab").nth(2)).toHaveAttribute(
+		"aria-expanded",
+		"true",
+	);
 });
 
 test("las flechas del teclado cambian de tab", async ({ page }) => {
