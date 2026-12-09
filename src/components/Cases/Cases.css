@@ -49,37 +49,12 @@
 }
 
 .case .thumb {
+	display: block;
+	width: 100%;
+	height: auto;
 	aspect-ratio: 16 / 9;
-	position: relative;
-	overflow: hidden;
-	display: flex;
-	align-items: center;
-	justify-content: center;
+	object-fit: cover;
 	border: 1px solid var(--line-soft);
-}
-
-.case .thumb span {
-	font-family: var(--font-family-mono);
-	font-size: clamp(14px, 2.4vw, 22px);
-	letter-spacing: 0.04em;
-	padding: 0 16px;
-	text-align: center;
-	overflow-wrap: anywhere;
-}
-
-.thumb.dark {
-	background: var(--ink);
-	color: var(--yellow);
-}
-
-.thumb.yellow {
-	background: var(--yellow);
-	color: var(--ink);
-}
-
-.thumb.red {
-	background: var(--red-ink);
-	color: var(--bone);
 }
 
 .case h3 {

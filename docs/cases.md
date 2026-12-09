@@ -6,7 +6,7 @@ Proyectos reales publicados, con cliente, proyecto y enlace al sitio en vivo.
 
 ## POR QUÉ SE IMPLEMENTÓ ASÍ
 
-El sitio se usa como destino de anuncios: solo se muestran trabajos verificables, sin cifras que no se puedan demostrar. La miniatura es un panel decorativo en CSS con el dominio, sin imágenes externas.
+El sitio se usa como destino de anuncios: solo se muestran trabajos verificables, sin cifras que no se puedan demostrar. La miniatura es un mockup local del sitio en `public/images/cases/`, sin imágenes externas.
 
 ## CÓMO FUNCIONA
 
@@ -14,12 +14,14 @@ Maquetado estático en plantilla, incrustado en el build, sin comportamiento. Ca
 
 ## REGLAS DE NEGOCIO
 
-| Regla     | Detalle                                                           |
-| --------- | ----------------------------------------------------------------- |
-| Casos     | Solo proyectos reales y publicados                                |
-| Contenido | Cliente y proyecto; cifras solo si son verificables               |
-| Enlace    | Sitio en vivo con `https`, `target="_blank"` y `rel="noopener"`   |
-| Dominios  | Lista aprobada en `e2e/cases.spec.ts`; un caso nuevo la actualiza |
+| Regla     | Detalle                                                                      |
+| --------- | ---------------------------------------------------------------------------- |
+| Casos     | Solo proyectos reales y publicados                                           |
+| Contenido | Cliente y proyecto; cifras solo si son verificables                          |
+| Enlace    | Sitio en vivo con `https`, `target="_blank"` y `rel="noopener"`              |
+| Dominios  | Lista aprobada en `e2e/cases.spec.ts`; un caso nuevo la actualiza            |
+| Miniatura | WebP 960×540, fondo de color de marca, `loading="lazy"` y `alt` descriptivo  |
+| Terceros  | Nombres y caras de personas ajenas al cliente se difuminan antes de capturar |
 
 ## SEGURIDAD ESPECÍFICA
 
@@ -27,10 +29,11 @@ Los enlaces de clientes viven solo en la plantilla, igual que los del pie, y el 
 
 ## ARCHIVOS / SECCIONES / EVENTOS INVOLUCRADOS
 
-| Ruta                    | Rol                                 |
-| ----------------------- | ----------------------------------- |
-| `src/components/Cases/` | Maquetado, estilos y módulo         |
-| `e2e/cases.spec.ts`     | Conteo, dominios aprobados y enlace |
+| Ruta                    | Rol                                  |
+| ----------------------- | ------------------------------------ |
+| `src/components/Cases/` | Maquetado, estilos y módulo          |
+| `public/images/cases/`  | Miniaturas optimizadas               |
+| `e2e/cases.spec.ts`     | Conteo, dominios, enlace y miniatura |
 
 ## TESTS
 

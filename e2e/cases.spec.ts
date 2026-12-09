@@ -26,3 +26,19 @@ test("casos reales con enlace seguro al sitio publicado", async ({ page }) => {
 	}
 	expect(hosts).toEqual(ALLOWED_CASE_HOSTS);
 });
+
+test("cada caso muestra su miniatura local con texto alternativo", async ({
+	page,
+}) => {
+	await page.goto("/");
+	const thumbs = page.locator("#casos img.thumb");
+	await expect(thumbs).toHaveCount(ALLOWED_CASE_HOSTS.length);
+	for (const thumb of await thumbs.all()) {
+		await thumb.scrollIntoViewIfNeeded();
+		await expect(thumb).toHaveAttribute("src", /^\/images\/cases\/.+\.webp$/);
+		await expect(thumb).toHaveAttribute("alt", /.{10,}/);
+		await expect
+			.poll(() => thumb.evaluate((img: HTMLImageElement) => img.naturalWidth))
+			.toBeGreaterThan(0);
+	}
+});

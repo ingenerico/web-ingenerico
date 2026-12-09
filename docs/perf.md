@@ -20,6 +20,7 @@ Fuentes empaquetadas con `font-display: swap` en CSS. JS en módulo con `defer` 
 | SVG         | Optimizado, con título accesible                                   |
 | Imágenes    | Dimensiones explícitas, `loading="lazy"` fuera del primer viewport |
 | Presupuesto | `dist/` total bajo 500 KB                                          |
+| Miniaturas  | Casos en WebP 960×540; con tres casos `dist/` queda en ~499 KB     |
 
 ## SEGURIDAD ESPECÍFICA
 
