@@ -11,7 +11,7 @@
 	cursor: pointer;
 	padding: 22px 0;
 	display: grid;
-	grid-template-columns: 40px 1fr 28px;
+	grid-template-columns: 1fr 28px;
 	gap: 14px;
 	align-items: baseline;
 	font-weight: 700;
@@ -26,14 +26,6 @@
 
 .faq summary:hover {
 	color: var(--red);
-}
-
-.faq summary .n {
-	font-family: var(--font-family-mono);
-	font-size: 11px;
-	letter-spacing: 0.12em;
-	color: var(--muted);
-	font-weight: 500;
 }
 
 .faq summary .plus {
@@ -60,7 +52,7 @@
 }
 
 .faq .ans {
-	padding: 0 0 30px 54px;
+	padding: 0 0 30px;
 	color: var(--muted);
 	max-width: 64ch;
 	line-height: 1.65;
@@ -73,12 +65,8 @@
 
 @media (width > 640px) {
 	.faq summary {
-		grid-template-columns: 64px 1fr 32px;
+		grid-template-columns: 1fr 32px;
 		gap: 24px;
 		padding: 26px 0;
-	}
-
-	.faq .ans {
-		padding-left: 88px;
 	}
 }

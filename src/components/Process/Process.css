@@ -22,11 +22,6 @@
 	color: var(--muted);
 }
 
-.steps .n b {
-	color: var(--red-ink);
-	font-weight: 700;
-}
-
 .steps h3 {
 	margin: 0;
 	font-weight: 700;
@@ -40,21 +35,6 @@
 	color: var(--muted);
 	font-size: 15px;
 	line-height: 1.5;
-}
-
-.steps .mark {
-	margin-top: auto;
-	width: 40px;
-	height: 40px;
-	border-radius: 50%;
-	background: var(--yellow);
-	display: flex;
-	align-items: center;
-	justify-content: center;
-	font-family: var(--font-family-mono);
-	font-size: 12px;
-	font-weight: 700;
-	letter-spacing: 0.05em;
 }
 
 @media (width > 540px) {
