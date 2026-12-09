@@ -35,7 +35,17 @@ Solo se anota o ejecuta bajo orden del desarrollador. DMARC y BIMI son de config
 
 ## SIGUIENTE TAREA CONCRETA
 
-Sin tareas pendientes.
+Revisión del desarrollador y activación manual de la campaña de Google Ads `c_web_servicios`, creada en pausa el 2026-12-08. No se activa sin su orden.
+
+| Ajuste             | Valor                                                                                                            |
+| ------------------ | ---------------------------------------------------------------------------------------------------------------- |
+| Tipo y red         | Búsqueda, solo red de Búsqueda de Google                                                                         |
+| Puja y presupuesto | Maximizar clics, tope CPC $2.500, $10.000/día                                                                    |
+| Ubicación          | Bogotá, Medellín, Cali, Barranquilla y Bucaramanga, solo presencia                                               |
+| Horario            | Lunes a viernes 8:00–11:00 y 14:00–17:00, hora Colombia                                                          |
+| Palabras clave     | 20 en frase o exacta                                                                                             |
+| Negativas          | Lista compartida `neg_competencia_y_no_clientes` (35 términos: competencia, plataformas, gratis, empleo, cursos) |
+| Anuncio            | 1 adaptable de búsqueda, 15 títulos y 4 descripciones con precios de la web                                      |
 
 ## TAREAS PENDIENTES
 
