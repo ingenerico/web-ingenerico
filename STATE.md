@@ -33,19 +33,15 @@ Solo se anota o ejecuta bajo orden del desarrollador. DMARC y BIMI son de config
 
 Última publicación verificada en producción el 2026-12-08: casos reales con miniaturas, hero sin ojo con WhatsApp, sin teléfono ni botón de agendar en barra y pie.
 
+## CAMPAÑAS
+
+| Campaña           | Estado                     | Nota                                                                                                |
+| ----------------- | -------------------------- | --------------------------------------------------------------------------------------------------- |
+| `c_web_servicios` | Activa desde el 2026-12-09 | Búsqueda, $10.000/día, 5 ciudades, L-V 8–11 y 14–17, lista negativa `neg_competencia_y_no_clientes` |
+
 ## SIGUIENTE TAREA CONCRETA
 
-Revisión del desarrollador y activación manual de la campaña de Google Ads `c_web_servicios`, creada en pausa el 2026-12-08. No se activa sin su orden.
-
-| Ajuste             | Valor                                                                                                            |
-| ------------------ | ---------------------------------------------------------------------------------------------------------------- |
-| Tipo y red         | Búsqueda, solo red de Búsqueda de Google                                                                         |
-| Puja y presupuesto | Maximizar clics, tope CPC $2.500, $10.000/día                                                                    |
-| Ubicación          | Bogotá, Medellín, Cali, Barranquilla y Bucaramanga, solo presencia                                               |
-| Horario            | Lunes a viernes 8:00–11:00 y 14:00–17:00, hora Colombia                                                          |
-| Palabras clave     | 20 en frase o exacta                                                                                             |
-| Negativas          | Lista compartida `neg_competencia_y_no_clientes` (35 términos: competencia, plataformas, gratis, empleo, cursos) |
-| Anuncio            | 1 adaptable de búsqueda, 15 títulos y 4 descripciones con precios de la web                                      |
+Deuda DMARC: decidir si el dominio enviará correo antes de endurecer la política.
 
 ## TAREAS PENDIENTES
 
