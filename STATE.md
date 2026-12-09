@@ -21,12 +21,17 @@
 
 ## DEUDA TÉCNICA
 
-Solo se anota o ejecuta bajo orden del desarrollador. Ambas son de configuración en Cloudflare, no de código.
+Solo se anota o ejecuta bajo orden del desarrollador. DMARC y BIMI son de configuración en Cloudflare; Precios toca contenido y datos de la web.
 
-| Deuda | Problema                                                       | Impacto                                                          | Decisión temporal                                              | Tarea pendiente                                                                               |
-| ----- | -------------------------------------------------------------- | ---------------------------------------------------------------- | -------------------------------------------------------------- | --------------------------------------------------------------------------------------------- |
-| DMARC | La política del dominio está en `p=none`                       | Un correo falso con @ingenerico.com no se frena, solo se informa | Monitoreo con informes en DMARC Management desde el 2026-12-08 | Revisar informes; si no hay fuentes ajenas, subir a `p=quarantine` y luego evaluar `p=reject` |
-| BIMI  | El dominio no publica logo verificado para bandejas de entrada | El logo no aparece junto a los correos; sin efecto en seguridad  | Se omite: exige DMARC en `quarantine` o más estricto           | Tras cerrar la deuda DMARC, publicar registro BIMI con el logo en SVG compatible              |
+| Deuda   | Problema                                                                                                                                 | Impacto                                                                          | Decisión temporal                                                                       | Tarea pendiente                                                                                 |
+| ------- | ---------------------------------------------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------------------- |
+| DMARC   | La política del dominio está en `p=none`                                                                                                 | Un correo falso con @ingenerico.com no se frena, solo se informa                 | Monitoreo con informes en DMARC Management desde el 2026-12-08                          | Revisar informes; si no hay fuentes ajenas, subir a `p=quarantine` y luego evaluar `p=reject`   |
+| BIMI    | El dominio no publica logo verificado para bandejas de entrada                                                                           | El logo no aparece junto a los correos; sin efecto en seguridad                  | Se omite: exige DMARC en `quarantine` o más estricto                                    | Tras cerrar la deuda DMARC, publicar registro BIMI con el logo en SVG compatible                |
+| Precios | La web promete hosting, dominio y correo incluidos sin plazo ni renovación; correo puede leerse como buzón; Shopify no tiene responsable | Cada cliente nuevo suma costo anual sin ingreso ($40.000 a $860.000 por cliente) | Investigación hecha el 2026-12-08 en `../negocio/precios-y-margenes.md`, fuera del repo | Aplicar los 4 hallazgos de la sección 6 de ese documento en `src/data/site.ts`, servicios y FAQ |
+
+## PUBLICACIÓN
+
+Última publicación verificada en producción el 2026-12-08: casos reales con miniaturas, hero sin ojo con WhatsApp, sin teléfono ni botón de agendar en barra y pie.
 
 ## SIGUIENTE TAREA CONCRETA
 
