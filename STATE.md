@@ -13,9 +13,9 @@
 ## DESPLIEGUES
 
 Se actualiza al terminar cada pase.
-| Ambiente                                      | Commit que corre | Última migración                            | Pendiente                                                    |
-| --------------------------------------------- | ---------------- | ------------------------------------------- | ------------------------------------------------------------ |
-| Producción (ingenerico.com, Cloudflare Pages) | `4f407eb`        | No aplica: sitio estático sin base de datos | Push de los ajustes de hero, servicios en móvil y numeración |
+| Ambiente                                      | Commit que corre | Última migración                            | Pendiente |
+| --------------------------------------------- | ---------------- | ------------------------------------------- | --------- |
+| Producción (ingenerico.com, Cloudflare Pages) | `7c49420`        | No aplica: sitio estático sin base de datos | Ninguno   |
 
 ## REGLAS DE TAREAS
 
