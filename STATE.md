@@ -30,8 +30,4 @@ Se actualiza al terminar cada pase.
 
 ## DEUDA TÉCNICA
 
-1. **Acciones del CI sobre Node.js 20.**
-   - Problema: `actions/checkout@v4`, `actions/setup-node@v4` y `pnpm/action-setup@v4` usan Node.js 20, retirado en los runners de GitHub; el CI muestra un aviso.
-   - Impacto: hoy solo es un aviso; cuando GitHub deje de forzar Node.js 24 el CI puede fallar.
-   - Decisión temporal: se mantienen las `v4`.
-   - Tarea pendiente: subir a `actions/checkout@v7`, `actions/setup-node@v7` y `pnpm/action-setup@v6` (compatibles con las entradas actuales) y verificar el CI en verde.
+Sin deuda pendiente.
