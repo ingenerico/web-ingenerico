@@ -27,7 +27,7 @@ Corre los pasos en este orden y falla al primero en rojo.
 
 La auditoría falla ante CVE crítico. Sin secretos en el workflow.
 
-`pnpm audit` puede tardar en registrar avisos nuevos: CVE-2026-140097 de Vite no aparecía. Ante un aviso publicado se compara la versión instalada con el aviso oficial. Biome no revisa `pnpm-lock.yaml` porque lo genera pnpm.
+El token solo tiene `contents: read`. Biome no revisa `pnpm-lock.yaml` porque lo genera pnpm. Límites de la auditoría en [Seguridad](./security.md#reglas-de-negocio).
 
 ## ARCHIVOS / SECCIONES / EVENTOS INVOLUCRADOS
 
@@ -44,3 +44,4 @@ El workflow es el test del gate. Los flujos corren contra el `dist/` recién con
 
 - [§10.3](../AGENTS.md#103-ci)
 - [§13](../AGENTS.md#13-checklist-de-lanzamiento)
+- [Seguridad](./security.md#reglas-de-negocio)
