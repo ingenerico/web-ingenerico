@@ -13,9 +13,9 @@
 ## DESPLIEGUES
 
 Se actualiza al terminar cada pase.
-| Ambiente                                      | Commit que corre | Última migración                            | Pendiente |
-| --------------------------------------------- | ---------------- | ------------------------------------------- | --------- |
-| Producción (ingenerico.com, Cloudflare Pages) | `7c49420`        | No aplica: sitio estático sin base de datos | Ninguno   |
+| Ambiente                                      | Commit que corre | Última migración                            | Pendiente                                  |
+| --------------------------------------------- | ---------------- | ------------------------------------------- | ------------------------------------------ |
+| Producción (ingenerico.com, Cloudflare Pages) | `7c49420`        | No aplica: sitio estático sin base de datos | Cabeceras de seguridad (`public/_headers`) |
 
 ## REGLAS DE TAREAS
 
@@ -30,8 +30,4 @@ Se actualiza al terminar cada pase.
 
 ## DEUDA TÉCNICA
 
-2. **Revisión completa de seguridad.**
-   - Problema: no hay una auditoría de seguridad posterior al lanzamiento.
-   - Impacto: pueden quedar vulnerabilidades sin detectar.
-   - Decisión temporal: ninguna.
-   - Tarea pendiente: revisar dependencias, configuración, CSP, enlaces externos y código; corregir lo que aparezca.
+Sin deuda pendiente.
