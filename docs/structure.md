@@ -20,10 +20,7 @@ Todas las secciones viven en su plantilla de componente y se incrustan en `index
 
 Sin datos ni enlaces externos en esta base. Vale lo definido en [§5.1](../AGENTS.md#51-prohibido-sin-excepción).
 
-| Regla                  | Detalle                                                                    |
-| ---------------------- | -------------------------------------------------------------------------- |
-| Servidor de desarrollo | Solo `localhost`; nunca `--host`, `server.host`, `allowedHosts`, proxy ni túnel |
-| Versión de Vite        | `7.3.8` o superior: corrige la ejecución remota de código CVE-2026-140097  |
+El servidor de desarrollo y la versión mínima de Vite se rigen por [Seguridad](./security.md#reglas-de-negocio).
 
 ## ARCHIVOS / SECCIONES / EVENTOS INVOLUCRADOS
 

@@ -30,6 +30,7 @@ Sin datos ni enlaces sensibles. Vale lo definido en [§5.1](../AGENTS.md#51-proh
 | ------------------------ | -------------------------------- |
 | `index.html`             | Metadatos y tarjeta social       |
 | `public/robots.txt`      | Acceso de rastreadores           |
+| `public/_headers`        | Cabeceras HTTP, ver [Seguridad](./security.md#cómo-funciona) |
 | `public/404.html`        | Página no encontrada sin indexar |
 | `public/favicon.svg`     | Icono oficial                    |
 | `public/images/logo.svg` | Logo oficial                     |
