@@ -13,9 +13,9 @@
 ## DESPLIEGUES
 
 Se actualiza al terminar cada pase.
-| Ambiente                                      | Commit que corre | Última migración                            | Pendiente                                  |
-| --------------------------------------------- | ---------------- | ------------------------------------------- | ------------------------------------------ |
-| Producción (ingenerico.com, Cloudflare Pages) | `7c49420`        | No aplica: sitio estático sin base de datos | Cabeceras de seguridad (`public/_headers`) |
+| Ambiente                                      | Commit que corre | Última migración                            | Pendiente |
+| --------------------------------------------- | ---------------- | ------------------------------------------- | --------- |
+| Producción (ingenerico.com, Cloudflare Pages) | `1964244`        | No aplica: sitio estático sin base de datos | Ninguno   |
 
 ## REGLAS DE TAREAS
 
