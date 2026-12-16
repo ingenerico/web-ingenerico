@@ -10,7 +10,7 @@ Un solo workflow ordenado evita que el tipado, los tests o el build se salten po
 
 ## CÓMO FUNCIONA
 
-Corre los pasos en este orden y falla al primero en rojo.
+Corre los pasos en este orden y falla al primero en rojo. Las acciones (`actions/checkout@v7`, `pnpm/action-setup@v6`, `actions/setup-node@v7`) corren sobre Node.js 24; una versión que use un Node.js retirado se actualiza.
 
 ## REGLAS DE NEGOCIO
 
