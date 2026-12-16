@@ -30,4 +30,8 @@ Se actualiza al terminar cada pase.
 
 ## DEUDA TÉCNICA
 
-Sin deuda pendiente.
+2. **Revisión completa de seguridad.**
+   - Problema: no hay una auditoría de seguridad posterior al lanzamiento.
+   - Impacto: pueden quedar vulnerabilidades sin detectar.
+   - Decisión temporal: ninguna.
+   - Tarea pendiente: revisar dependencias, configuración, CSP, enlaces externos y código; corregir lo que aparezca.
