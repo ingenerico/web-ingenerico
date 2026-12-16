@@ -26,15 +26,15 @@ Sin datos ni enlaces sensibles. Vale lo definido en [§5.1](../AGENTS.md#51-proh
 
 ## ARCHIVOS / SECCIONES / EVENTOS INVOLUCRADOS
 
-| Ruta                     | Rol                              |
-| ------------------------ | -------------------------------- |
-| `index.html`             | Metadatos y tarjeta social       |
-| `public/robots.txt`      | Acceso de rastreadores           |
+| Ruta                     | Rol                                                          |
+| ------------------------ | ------------------------------------------------------------ |
+| `index.html`             | Metadatos y tarjeta social                                   |
+| `public/robots.txt`      | Acceso de rastreadores                                       |
 | `public/_headers`        | Cabeceras HTTP, ver [Seguridad](./security.md#cómo-funciona) |
-| `public/404.html`        | Página no encontrada sin indexar |
-| `public/favicon.svg`     | Icono oficial                    |
-| `public/images/logo.svg` | Logo oficial                     |
-| `e2e/seo.spec.ts`        | Metadatos y logo                 |
+| `public/404.html`        | Página no encontrada sin indexar                             |
+| `public/favicon.svg`     | Icono oficial                                                |
+| `public/images/logo.svg` | Logo oficial                                                 |
+| `e2e/seo.spec.ts`        | Metadatos y logo                                             |
 
 ## TESTS
 
