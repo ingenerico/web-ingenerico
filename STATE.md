@@ -15,7 +15,7 @@
 Se actualiza al terminar cada pase.
 | Ambiente                                      | Commit que corre | Última migración                            | Pendiente |
 | --------------------------------------------- | ---------------- | ------------------------------------------- | --------- |
-| Producción (ingenerico.com, Cloudflare Pages) | `ff601b2`        | No aplica: sitio estático sin base de datos | Ninguno   |
+| Producción (ingenerico.com, Cloudflare Pages) | `5433171`        | No aplica: sitio estático sin base de datos | Ninguno   |
 
 ## REGLAS DE TAREAS
 
