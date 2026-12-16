@@ -27,6 +27,8 @@ Corre los pasos en este orden y falla al primero en rojo.
 
 La auditoría falla ante CVE crítico. Sin secretos en el workflow.
 
+`pnpm audit` puede tardar en registrar avisos nuevos: CVE-2026-140097 de Vite no aparecía. Ante un aviso publicado se compara la versión instalada con el aviso oficial. Biome no revisa `pnpm-lock.yaml` porque lo genera pnpm.
+
 ## ARCHIVOS / SECCIONES / EVENTOS INVOLUCRADOS
 
 | Ruta                       | Rol                                   |
